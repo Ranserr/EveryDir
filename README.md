@@ -5,8 +5,8 @@ Windows 10·11 x64용 분할 파일 관리자입니다. 여러 폴더를 한 창
 **[Windows 설치 파일 다운로드](https://github.com/Ranserr/EveryDir/releases/latest/download/EveryDir.App-win-Setup.exe)** · [최신 릴리스와 변경 사항](https://github.com/Ranserr/EveryDir/releases/latest) · [모든 버전](https://github.com/Ranserr/EveryDir/releases)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-dark.png">
-  <img alt="EveryDir 상단 검색창과 문서·다운로드·프로젝트·사진 폴더를 나란히 연 네 칸 화면" src="images/main-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-dark-041.png">
+  <img alt="EveryDir 상단 검색창과 문서·다운로드·프로젝트·사진 폴더를 나란히 연 네 칸 화면" src="images/main-light-041.png">
 </picture>
 
 ## 검색해서 바로 열기
@@ -33,7 +33,7 @@ Windows 10·11 x64용 분할 파일 관리자입니다. 여러 폴더를 한 창
 <details>
 <summary>단방향 전송 화면 보기</summary>
 
-![단방향을 켠 네 칸과 전송 방향 표시](images/direction.png)
+![단방향을 켠 네 칸과 전송 방향 표시](images/direction-041.png)
 
 </details>
 
